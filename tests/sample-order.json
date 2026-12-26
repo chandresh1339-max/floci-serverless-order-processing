@@ -1,0 +1,15 @@
+{
+  "customerId": "customer-1001",
+  "items": [
+    {
+      "sku": "SKU-001",
+      "quantity": 2,
+      "unitPrice": 19.99
+    },
+    {
+      "sku": "SKU-002",
+      "quantity": 1,
+      "unitPrice": 5.5
+    }
+  ]
+}
